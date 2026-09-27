@@ -198,6 +198,25 @@ Coverage includes:
 
 ## Infrastructure, Monitoring, and Self-Hosted Tools
 
+### [Antigravity API & Multi-Account Dashboard](https://github.com/marceloasl99/antigravity-api-dashboard)
+
+A high-throughput, OpenAI-compatible REST API gateway and real-time observability dashboard for Google's Antigravity CLI (`agy`) with multi-account round-robin load balancing.
+
+Key capabilities:
+
+- full drop-in compatibility with OpenAI `/v1/chat/completions` (with SSE streaming) and `/v1/models`;
+- multi-account round-robin pool routing across isolated Google accounts to multiply rate limits;
+- pinpoint model-prefix routing (`p1/`, `p2/`, `p3/`) or automatic load balancing;
+- responsive web dashboard on port `80` with real-time token telemetry and OAuth expiration tracking;
+- dynamic profile enabling/disabling from the UI without restarting daemons;
+- per-profile semaphore concurrency control to avoid CLI subprocess contention;
+- production-ready `systemd` background service units with Gunicorn multi-worker orchestration;
+- drop-in integration with LibreChat, OpenWebUI, LiteLLM, Cursor, and LangChain.
+
+**Technologies:** Python · Flask · Gunicorn · Antigravity CLI · Shell · Systemd · REST APIs · SSE Streaming
+
+---
+
 ### [Linux HomeLab Dashboard](https://github.com/marceloasl99/linux-homelab-dashboard)
 
 A responsive monitoring and service-management dashboard for Ubuntu, LXD, Docker, and Portainer.
@@ -355,3 +374,4 @@ Cybersecurity integrated into IT/OT design.
 Explore the repositories to find practical projects involving **IT/OT, industrial networks, Modbus TCP, Cisco IOS-XE, SCADA, Linux, Windows, cybersecurity, monitoring, and automation**.
 
 </div>
+```
