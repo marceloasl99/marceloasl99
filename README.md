@@ -374,4 +374,3 @@ Cybersecurity integrated into IT/OT design.
 Explore the repositories to find practical projects involving **IT/OT, industrial networks, Modbus TCP, Cisco IOS-XE, SCADA, Linux, Windows, cybersecurity, monitoring, and automation**.
 
 </div>
-```
