@@ -1,16 +1,16 @@
 <div align="center">
 
-<a href="#user-content-ot"><picture><source media="(max-width: 600px)" srcset="assets/rung-ot-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rung-ot-dark.svg"><img src="assets/rung-ot-light.svg" width="100%" align="top" alt="OT and industrial networks: Cisco or Modbus, and PowerShell"></picture></a>
-<a href="#user-content-ai"><picture><source media="(max-width: 600px)" srcset="assets/rung-ai-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rung-ai-dark.svg"><img src="assets/rung-ai-light.svg" width="100%" align="top" alt="AI, LLMs and RAG: llama.cpp or n8n, and Python"></picture></a>
-<a href="#user-content-infra"><picture><source media="(max-width: 600px)" srcset="assets/rung-infra-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rung-infra-dark.svg"><img src="assets/rung-infra-light.svg" width="100%" align="top" alt="Infrastructure and self-hosted: Docker or LXD, and Linux"></picture></a>
-<a href="#user-content-data"><picture><source media="(max-width: 600px)" srcset="assets/rung-data-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rung-data-dark.svg"><img src="assets/rung-data-light.svg" width="100%" align="top" alt="Data and analysis: Streamlit or Jupyter, and Python"></picture></a>
+<a href="#user-content-ot"><picture><source media="(max-width: 480px)" srcset="assets/rung-ot-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rung-ot-dark.svg"><img src="assets/rung-ot-light.svg" width="560" align="top" alt="OT and industrial networks: Cisco, Modbus and PowerShell"></picture></a>
+<a href="#user-content-ai"><picture><source media="(max-width: 480px)" srcset="assets/rung-ai-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rung-ai-dark.svg"><img src="assets/rung-ai-light.svg" width="560" align="top" alt="AI, LLMs and RAG: llama.cpp, n8n and Python"></picture></a>
+<a href="#user-content-infra"><picture><source media="(max-width: 480px)" srcset="assets/rung-infra-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rung-infra-dark.svg"><img src="assets/rung-infra-light.svg" width="560" align="top" alt="Infrastructure and self-hosted: Docker, LXD and Linux"></picture></a>
+<a href="#user-content-data"><picture><source media="(max-width: 480px)" srcset="assets/rung-data-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rung-data-dark.svg"><img src="assets/rung-data-light.svg" width="560" align="top" alt="Data and analysis: Streamlit, Jupyter and Python"></picture></a>
 
-<sub>My projects as a ladder diagram. Select a rung to jump to that group.</sub>
+<sub>Select a row to explore my projects in that area.</sub>
 
 ### IT/OT · Industrial Networks · Automation · Cybersecurity · Local AI
 
 Production Engineer with more than 15 years in industrial automation, OT infrastructure and industrial networks.<br/>
-I build small, practical tools for the problems I meet at work and in my HomeLab.
+I build practical tools for industrial networks, infrastructure and local AI: lightweight, auditable and well documented.
 
 <a href="https://www.linkedin.com/in/marcelo-as-lopes"><img src="assets/btn-linkedin.svg" height="34" alt="LinkedIn"></a>
 <a href="https://github.com/marceloasl99?tab=repositories"><img src="assets/btn-repositories.svg" height="34" alt="All repositories"></a>
@@ -23,7 +23,7 @@ I build small, practical tools for the problems I meet at work and in my HomeLab
 
 I work where IT meets the plant floor: PLCs, SCADA, industrial protocols, Cisco switching, servers and the security controls that keep them running. I hold postgraduate degrees in **Industrial Automation** and **Occupational Safety Engineering** from the University of São Paulo.
 
-Most of what I publish follows the same rules: read-only when it touches a network, light on resources, usable offline or in restricted networks, and documented.
+Most of what I publish follows the same principles: minimal impact on the network, read-only collection from devices, bounded scope, offline use and clear documentation.
 
 ## What I'm building now
 
@@ -68,7 +68,7 @@ A terminal launcher for running GGUF models locally with llama.cpp on Windows, L
 | [cisco-c9200-ot-investigation-collector](https://github.com/marceloasl99/cisco-c9200-ot-investigation-collector) | Time-bounded, read-only collector for Catalyst 9200 investigations: health, logs, interfaces, VLANs, STP, MAC and ARP in one report | PowerShell · Plink |
 | [Modbus-TCP-Server-Monitor](https://github.com/marceloasl99/Modbus-TCP-Server-Monitor) | Modbus TCP server simulator with a real-time GUI: RX/TX frames, per-client counters and session logs | PowerShell · Windows Forms |
 | [ot-network-discovery](https://github.com/marceloasl99/ot-network-discovery) | IPv4 neighbor discovery and OT network inventory on Windows | PowerShell |
-| [industrial-toolkit](https://github.com/marceloasl99/industrial-toolkit)<br/><a href="https://marceloasl99.github.io/industrial-toolkit/"><img src="assets/demo.svg" height="20" align="top" alt="Live demo"></a> | 52 offline converters, calculators and diagnostic tools for IT, OT, IoT and Industry 4.0 | JavaScript · PWA |
+| [industrial-toolkit](https://github.com/marceloasl99/industrial-toolkit)<br/><a href="https://marceloasl99.github.io/industrial-toolkit/"><img src="assets/demo.svg" height="20" align="top" alt="Live demo"></a> | ForgeTools: 52 offline converters, calculators and diagnostic tools for IT, OT, IoT and Industry 4.0 | JavaScript · PWA |
 | [windows-full-system-report](https://github.com/marceloasl99/windows-full-system-report) | Hardware, OS, network and security inventory of a Windows machine in one TXT report | PowerShell |
 | [portscanner](https://github.com/marceloasl99/portscanner)<br/><a href="https://marceloasl99.github.io/portscanner/"><img src="assets/demo.svg" height="20" align="top" alt="Live demo"></a> | TCP port checker in two modes: PHP web scanner and local PowerShell inspector for ports, firewall and traffic | PowerShell · PHP |
 
@@ -112,15 +112,15 @@ A terminal launcher for running GGUF models locally with llama.cpp on Windows, L
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/marceloasl99/radar-imoveis"><img src="assets/shot-radar.webp" width="100%" alt="Map of São Paulo with 600 property listings colored by score"></a><br/><sub><b>radar-imoveis</b>: 600 listings on the map, colored by score</sub></td>
-<td width="50%" valign="top"><a href="https://marceloasl99.github.io/brasileirao-rebaixamento-2026/"><img src="assets/shot-brasileirao.webp" width="100%" alt="Relegation odds by club next to the league table"></a><br/><sub><b>brasileirao-rebaixamento-2026</b>: relegation odds by club</sub></td>
+<td width="50%" valign="top"><a href="https://marceloasl99.github.io/brasileirao-rebaixamento-2026/"><img src="assets/shot-brasileirao.webp" width="100%" alt="Relegation probability by club next to the league table"></a><br/><sub><b>brasileirao-rebaixamento-2026</b>: relegation probability by club</sub></td>
 </tr>
 </table>
 
 | Project | What it does | Stack |
 |---|---|---|
 | [radar-imoveis](https://github.com/marceloasl99/radar-imoveis) | Real estate pipeline and opportunity scoring for São Paulo listings: scraping, cleaning and deduplication | Python · Streamlit |
-| [mega-sena](https://github.com/marceloasl99/mega-sena)<br/><a href="https://marceloasl99.github.io/mega-sena/"><img src="assets/demo.svg" height="20" align="top" alt="Live demo"></a> | Statistical analysis, simulator and pool planner for the Mega-Sena lottery, using official CAIXA data | Python · Streamlit |
-| [brasileirao-rebaixamento-2026](https://github.com/marceloasl99/brasileirao-rebaixamento-2026)<br/><a href="https://marceloasl99.github.io/brasileirao-rebaixamento-2026/"><img src="assets/demo.svg" height="20" align="top" alt="Live demo"></a> | Relegation simulator for the 2026 Brazilian league, with a calibrated stochastic model and Monte Carlo simulation | HTML · JavaScript |
+| [mega-sena](https://github.com/marceloasl99/mega-sena)<br/><a href="https://marceloasl99.github.io/mega-sena/"><img src="assets/demo.svg" height="20" align="top" alt="Live demo"></a> | Educational statistical study of the Mega-Sena lottery: randomness tests, Monte Carlo simulation and expected loss, using official CAIXA data | Python · Streamlit |
+| [brasileirao-rebaixamento-2026](https://github.com/marceloasl99/brasileirao-rebaixamento-2026)<br/><a href="https://marceloasl99.github.io/brasileirao-rebaixamento-2026/"><img src="assets/demo.svg" height="20" align="top" alt="Live demo"></a> | Monte Carlo simulator of relegation scenarios in the 2026 Brazilian league, with a calibrated stochastic model and 20,000 simulated seasons per run | HTML · JavaScript |
 | [astro-history](https://github.com/marceloasl99/astro-history)<br/><a href="https://marceloasl99.github.io/astro-history/"><img src="assets/demo.svg" height="20" align="top" alt="Live demo"></a> | Reproducible statistical research comparing historical events with astronomical datasets | Python |
 | [deteccao-anomalias-transacoes](https://github.com/marceloasl99/deteccao-anomalias-transacoes) | Anomaly detection in credit card transactions | Jupyter Notebook |
 
@@ -200,7 +200,7 @@ Documentation as part of the solution.
 
 Engenheiro de Produção com mais de 15 anos em automação industrial, infraestrutura OT e redes industriais, com pós-graduação em Automação Industrial e em Engenharia de Segurança do Trabalho pela USP.
 
-Publico aqui ferramentas pequenas e práticas: coletores somente leitura para redes Cisco e OT, simuladores de protocolo industrial, painéis para HomeLab e, mais recentemente, projetos com LLMs locais, RAG e n8n. A maioria funciona offline e tem documentação em português ou inglês.
+Publico aqui ferramentas práticas: coletores somente leitura para redes Cisco e OT, simuladores de protocolo industrial, painéis para HomeLab e, mais recentemente, projetos com LLMs locais, RAG e n8n. A maioria funciona offline e tem documentação em português ou inglês.
 
 </details>
 
