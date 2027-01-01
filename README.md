@@ -1,376 +1,144 @@
 <div align="center">
 
-# IT/OT • Industrial Automation • Cybersecurity
+# Hi, I'm Marcelo Lopes 👋
 
-### Production Engineer focused on industrial automation, OT infrastructure, network troubleshooting, and systems integration
+### IT/OT · Industrial Networks · Automation · Cybersecurity · Local AI
 
-More than 15 years of experience working with automation solutions, PLCs, SCADA platforms, industrial networks, infrastructure, and operational technology environments.
+Production Engineer with more than 15 years in industrial automation, OT infrastructure and industrial networks.<br/>
+I build small, practical tools for the problems I meet at work and in my HomeLab.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-as-lopes)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marceloasl99)
-
-</div>
-
----
-
-## About Me
-
-Production Engineer with postgraduate specializations in **Industrial Automation** and **Occupational Safety Engineering**.
-
-My experience combines industrial automation, IT/OT infrastructure, industrial networking, systems integration, server administration, technical troubleshooting, and cybersecurity practices for operational environments.
-
-Current technical focus:
-
-- IT/OT infrastructure and industrial network architecture;
-- industrial automation and process supervision;
-- PLC, SCADA, sensor, and field-device integration;
-- Modbus RTU/TCP, CAN, MQTT, and OPC UA;
-- Cisco switching, VLANs, STP, industrial Ethernet, and network diagnostics;
-- Linux, Windows Server, LXD, Docker, and self-hosted services;
-- industrial cybersecurity, segmentation, secure remote access, and monitoring;
-- Python, PowerShell, JavaScript, and browser-based technical tools;
-- lightweight, offline-ready, and edge-oriented solutions.
-
----
-
-## Core Areas
-
-### Industrial Automation
-
-- PLC programming and troubleshooting;
-- Ladder Logic and industrial control systems;
-- WEG, Phoenix Contact, Delta, and Schneider Electric platforms;
-- Siemens and Allen-Bradley concepts and integration environments;
-- process supervision, alarms, events, and operational dashboards;
-- Elipse SCADA and Rapid SCADA;
-- PLC, sensor, actuator, and field-device integration.
-
-### Industrial Communication
-
-- Modbus RTU and Modbus TCP;
-- CAN networks;
-- MQTT;
-- OPC UA;
-- serial and Ethernet-based industrial communication;
-- protocol analysis, simulation, data acquisition, and troubleshooting.
-
-### IT/OT Networks and Cybersecurity
-
-- industrial network segmentation;
-- Cisco switching and industrial Ethernet troubleshooting;
-- VLAN, trunk, EtherChannel, STP, MAC, ARP, ACL, and interface analysis;
-- firewall rules and access-control policies;
-- secure remote access;
-- network and service visibility;
-- SIEM and IDS concepts;
-- vulnerability awareness and security baselines;
-- server, endpoint, and container monitoring;
-- practical cybersecurity controls for industrial environments.
-
-> Security and network projects in this profile are intended only for systems and networks that the operator owns or is explicitly authorized to test.
-
-### Infrastructure and DevOps
-
-```text
-Linux Administration       Windows Server             LXD
-Docker                     Portainer                  HomeLab
-Network Services           DNS and VPN                Firewalls
-Monitoring                 Troubleshooting            Automation
-Self-hosted Services       Edge Systems               Virtualization
-```
-
-My infrastructure projects prioritize:
-
-- practical troubleshooting;
-- low resource consumption;
-- simple deployment;
-- transparent configuration;
-- responsive interfaces;
-- operation in restricted or offline networks;
-- useful logs and diagnostics;
-- clear technical documentation.
-
----
-
-## Technologies
-
-<div align="center">
-
-![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Web_Tools-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-Web_Backends-777BB4?style=flat-square&logo=php&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Administration-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-Infrastructure-0078D4?style=flat-square&logo=windows11&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-Cloud-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marcelo-as-lopes)
+[![Repositories](https://img.shields.io/badge/GitHub-All_repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marceloasl99?tab=repositories)
 
 </div>
 
-Additional technologies and tools:
+---
 
-```text
-Cisco IOS / IOS-XE      Modbus TCP / RTU          MQTT
-OPC UA                  CAN                       SCADA
-HTML / CSS              SQL                       Bash
-Flask                   Google Sheets             REST APIs
-AutoCAD                 SAP S/4HANA               Data visualization
-```
+## About me
+
+I work where IT meets the plant floor: PLCs, SCADA, industrial protocols, Cisco switching, servers and the security controls that keep them running. I hold postgraduate degrees in **Industrial Automation** and **Occupational Safety Engineering** from the University of São Paulo.
+
+Most of what I publish follows the same rules: read-only when it touches a network, light on resources, usable offline or in restricted networks, and documented.
+
+## What I'm building now
+
+- 🤖 **[n8n-workflow-atendimento](https://github.com/marceloasl99/n8n-workflow-atendimento)**: a Telegram customer-service bot whose n8n workflow is generated from Python, with RAG over a knowledge base. [Try the bot](https://t.me/nondez26_bot).
+- 🧠 **[local-llm](https://github.com/marceloasl99/local-llm)**: a terminal launcher for running GGUF models locally with llama.cpp on Windows, Linux and macOS.
+- 🗺 **[scan-it-ot-network](https://github.com/marceloasl99/scan-it-ot-network)**: read-only inventory of Cisco switches and FortiGate firewalls with an offline topology map. [See the demo](https://marceloasl99.github.io/scan-it-ot-network/).
 
 ---
 
-# Featured Projects
+## Projects
 
-## OT, Industrial Networking, and Diagnostics
+### 🏭 OT and industrial networks
 
-### [Cisco C9200 OT Investigation Collector](https://github.com/marceloasl99/cisco-c9200-ot-investigation-collector)
+| Project | What it does | Stack |
+|---|---|---|
+| [scan-it-ot-network](https://github.com/marceloasl99/scan-it-ot-network) · [demo](https://marceloasl99.github.io/scan-it-ot-network/) | Read-only inventory of Cisco switches and FortiGate firewalls across IT/OT networks: consolidated TXT reports and an interactive, offline, bilingual topology map | PowerShell · HTML |
+| [cisco-c9200-ot-investigation-collector](https://github.com/marceloasl99/cisco-c9200-ot-investigation-collector) | Time-bounded, read-only collector for Catalyst 9200 investigations: health, logs, interfaces, VLANs, STP, MAC and ARP in one report | PowerShell · Plink |
+| [Modbus-TCP-Server-Monitor](https://github.com/marceloasl99/Modbus-TCP-Server-Monitor) | Modbus TCP server simulator with a real-time GUI: RX/TX frames, per-client counters and session logs | PowerShell · Windows Forms |
+| [ot-network-discovery](https://github.com/marceloasl99/ot-network-discovery) | IPv4 neighbor discovery and OT network inventory on Windows | PowerShell |
+| [industrial-toolkit](https://github.com/marceloasl99/industrial-toolkit) | 52 offline converters, calculators and diagnostic tools for IT, OT, IoT and Industry 4.0 | JavaScript · PWA |
+| [windows-full-system-report](https://github.com/marceloasl99/windows-full-system-report) | Hardware, OS, network and security inventory of a Windows machine in one TXT report | PowerShell |
+| [portscanner](https://github.com/marceloasl99/portscanner) · [demo](https://marceloasl99.github.io/portscanner/) | TCP port checker in two modes: PHP web scanner and local PowerShell inspector for ports, firewall and traffic | PowerShell · PHP |
 
-A time-bounded, read-only PowerShell collector for Cisco Catalyst 9200 and IOS-XE investigations in OT networks.
+> Network and security tools in this profile are meant only for systems the operator owns or is explicitly authorized to test.
 
-Key capabilities:
+### 🧠 AI, LLMs and RAG
 
-- multi-switch collection through PuTTY Plink;
-- uptime, hardware, stack, CPU, memory, environment, and software data;
-- interface state, traffic, counters, errors, optics, and err-disable analysis;
-- VLAN, trunk, EtherChannel, STP, MAC, ARP, CDP, and LLDP collection;
-- port security, authentication, ACL, DHCP Snooping, DAI, IP Source Guard, and storm-control visibility;
-- optional focused VLAN and MAC investigations;
-- hard timeout per switch with partial-output preservation;
-- one consolidated timestamped TXT report.
+| Project | What it does | Stack |
+|---|---|---|
+| [local-llm](https://github.com/marceloasl99/local-llm) | Terminal launcher for local GGUF models: responsive TUI, automatic CPU/Metal/Vulkan/CUDA tuning, Web UI, local API and a model benchmark | Python · llama.cpp |
+| [canonical-rag](https://github.com/marceloasl99/canonical-rag) | Two-stage RAG engine that needs no GPU and about 40 MB of RAM: SQLite FTS5, a local FlashRank reranker and semantic caching | Python · FastAPI |
+| [n8n-workflow-atendimento](https://github.com/marceloasl99/n8n-workflow-atendimento) · [bot](https://t.me/nondez26_bot) | Telegram customer-service bot with the n8n workflow generated by code: RAG, guided support, tickets and a queue. Learning project with fictional data | Python · n8n |
+| [local-doc-consolidator](https://github.com/marceloasl99/local-doc-consolidator) | Fully offline consolidator and OCR indexer for PDF, Word, Excel, PowerPoint and images, designed to feed Microsoft 365 Copilot | Python · RapidOCR |
+| [antigravity-api-dashboard](https://github.com/marceloasl99/antigravity-api-dashboard) | OpenAI-compatible API gateway and web dashboard for the Antigravity CLI, with multi-account round-robin | Python · Flask |
+| [agy-cli-toolbar](https://github.com/marceloasl99/agy-cli-toolbar) | Two-line status bar for the Antigravity CLI: live API cost, context caching, quota bars and token speed | Python |
 
-**Technologies:** PowerShell · Cisco IOS-XE · Catalyst 9200 · Plink · SSH · OT Networking
+### 🖥 Infrastructure and self-hosted
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| [linux-homelab-dashboard](https://github.com/marceloasl99/linux-homelab-dashboard) | Zero-database monitoring portal for Ubuntu, LXD containers and Docker, with real-time metrics and a service catalog | Python · Flask |
+| [dashboard-financeiro](https://github.com/marceloasl99/dashboard-financeiro) · [demo](https://marceloasl99.github.io/dashboard-financeiro/) | Finance OS: personal finance with accounts, credit cards, recurring expenses, budgets, cash-flow projection and statement import. Runs in the browser or on your own Linux server | JavaScript · FastAPI · nginx |
+| [AcupunctureOS](https://github.com/marceloasl99/AcupunctureOS) | Management system for an acupuncture practice: schedule, patients, records with AI, treatment plans and finances | Django · Docker |
 
-### [Modbus TCP Server Monitor](https://github.com/marceloasl99/modbus-tcp-server-monitor)
+### 📊 Data and analysis
 
-A Windows PowerShell Modbus TCP server simulator with a responsive real-time monitoring GUI.
+| Project | What it does | Stack |
+|---|---|---|
+| [radar-imoveis](https://github.com/marceloasl99/radar-imoveis) | Real estate pipeline and opportunity scoring for São Paulo listings: scraping, cleaning and deduplication | Python · Streamlit |
+| [mega-sena](https://github.com/marceloasl99/mega-sena) · [demo](https://marceloasl99.github.io/mega-sena/) | Statistical analysis, simulator and pool planner for the Mega-Sena lottery, using official CAIXA data | Python · Streamlit |
+| [brasileirao-rebaixamento-2026](https://github.com/marceloasl99/brasileirao-rebaixamento-2026) · [demo](https://marceloasl99.github.io/brasileirao-rebaixamento-2026/) | Relegation simulator for the 2026 Brazilian league, with a calibrated stochastic model and Monte Carlo simulation | HTML · JavaScript |
+| [astro-history](https://github.com/marceloasl99/astro-history) · [demo](https://marceloasl99.github.io/astro-history/) | Reproducible statistical research comparing historical events with astronomical datasets | Python |
+| [deteccao-anomalias-transacoes](https://github.com/marceloasl99/deteccao-anomalias-transacoes) | Anomaly detection in credit card transactions | Jupyter Notebook |
 
-Key capabilities:
+<details>
+<summary><b>🎮 Web apps, games and learning projects</b></summary>
 
-- multiple concurrent Modbus TCP clients;
-- real-time RX and TX frame visualization;
-- packet and byte counters per client;
-- active-client monitoring;
-- address and value-change tracking;
-- persistent holding-register and coil values;
-- complete session logs and separate value-change logs;
-- support for FC01, FC02, FC03, FC04, FC05, FC06, FC15, and FC16.
+<br/>
 
-**Technologies:** PowerShell · Windows Forms · C# · Modbus TCP · Industrial Automation
+| Project | What it does |
+|---|---|
+| [cyber-bbs](https://github.com/marceloasl99/cyber-bbs) · [demo](https://marceloasl99.github.io/cyber-bbs/) | 1990s BBS simulator for the browser: ANSI terminal, live news, weather, Netmail and games |
+| [arcade-retro-web](https://github.com/marceloasl99/arcade-retro-web) · [demo](https://marceloasl99.github.io/arcade-retro-web/) | 12 classic arcade games with a CRT look, synthesized sound and touch controls |
+| [football-manager-en](https://github.com/marceloasl99/football-manager-en) · [demo](https://marceloasl99.github.io/football-manager-en/) | Football management simulation that runs entirely in the browser |
+| [calculator](https://github.com/marceloasl99/calculator) · [demo](https://marceloasl99.github.io/calculator/) | Scientific calculator with a function plotter, finance lab and CIDR subnet calculator |
+| [universal-toolkit](https://github.com/marceloasl99/universal-toolkit) | More than 80 offline browser tools: text, cryptography, finance, math and networking |
+| [wearos-gym-app](https://github.com/marceloasl99/wearos-gym-app) | Wear OS gym app that works without a phone and counts repetitions from arm movement |
+| [espanhol-aulas-para-it](https://github.com/marceloasl99/espanhol-aulas-para-it) · [demo](https://marceloasl99.github.io/espanhol-aulas-para-it/) | Spanish lessons for IT professionals |
+| DIO challenges | [finance app with Plaid Sandbox](https://github.com/marceloasl99/dio-app-exemplo) · [vibe-coding finance app](https://github.com/marceloasl99/dio-lab-vibe-coding-app-financas) · [AI-made podcast](https://github.com/marceloasl99/dio-podcast-ia) · [LLM notebook](https://github.com/marceloasl99/dio-notebook-llm) |
 
----
-
-### [Port Scanner](https://github.com/marceloasl99/portscanner)
-
-An experimental TCP service-checking toolkit for authorized HomeLab and local-network environments.
-
-Key capabilities:
-
-- checks one or multiple IPv4 targets;
-- presets for common, web, remote-access, Windows, database, and industrial/IoT ports;
-- clear per-target results and connection timing;
-- PHP server-side TCP checks;
-- local Windows inspection mode for listening ports, processes, PIDs, and exposure scope;
-- copy-ready reports.
-
-**Technologies:** PowerShell · PHP · HTML · CSS · JavaScript · TCP/IP
-
----
-
-### [Windows Full System Report](https://github.com/marceloasl99/windows-full-system-report)
-
-A comprehensive PowerShell inventory and diagnostic report generator for Windows 10 and Windows 11.
-
-Coverage includes:
-
-- hardware, firmware, storage, memory, GPU, USB, and PnP devices;
-- IP, DNS, routes, Wi-Fi, interfaces, listeners, and active connections;
-- software, services, processes, startup entries, and scheduled tasks;
-- Defender, firewall, Secure Boot, TPM, BitLocker, and security policies;
-- users, groups, sessions, shares, printers, updates, virtualization, and event diagnostics;
-- one timestamped UTF-8 TXT report.
-
-**Technologies:** PowerShell · Windows · WMI/CIM · Networking · Security Diagnostics
+</details>
 
 ---
 
-## Infrastructure, Monitoring, and Self-Hosted Tools
+## Stack
 
-### [Antigravity API & Multi-Account Dashboard](https://github.com/marceloasl99/antigravity-api-dashboard)
+| Area | Tools |
+|---|---|
+| Languages | PowerShell · Python · JavaScript · PHP · Bash · SQL |
+| Automation | PLCs (WEG, Phoenix Contact, Delta, Schneider Electric) · Ladder · Elipse SCADA · Rapid SCADA |
+| Industrial protocols | Modbus RTU/TCP · CAN · MQTT · OPC UA |
+| Networks | Cisco IOS and IOS-XE · VLAN · STP · EtherChannel · ACL · firewalls · VPN |
+| Infrastructure | Linux · Windows Server · LXD · Docker · Portainer · nginx |
+| AI | llama.cpp · RAG · n8n · OpenAI-compatible APIs |
 
-A high-throughput, OpenAI-compatible REST API gateway and real-time observability dashboard for Google's Antigravity CLI (`agy`) with multi-account round-robin load balancing.
+## Education and certifications
 
-Key capabilities:
+- **MBA in Industrial Automation**, University of São Paulo (PECE)
+- **Specialization in Occupational Safety Engineering**, University of São Paulo (PECE)
+- **Production Engineering**, Anhembi Morumbi University
+- Google Cybersecurity Professional Certificate · Microsoft Azure Fundamentals (AZ-900) · CCNAv7: Introduction to Networks
 
-- full drop-in compatibility with OpenAI `/v1/chat/completions` (with SSE streaming) and `/v1/models`;
-- multi-account round-robin pool routing across isolated Google accounts to multiply rate limits;
-- pinpoint model-prefix routing (`p1/`, `p2/`, `p3/`) or automatic load balancing;
-- responsive web dashboard on port `80` with real-time token telemetry and OAuth expiration tracking;
-- dynamic profile enabling/disabling from the UI without restarting daemons;
-- per-profile semaphore concurrency control to avoid CLI subprocess contention;
-- production-ready `systemd` background service units with Gunicorn multi-worker orchestration;
-- drop-in integration with LibreChat, OpenWebUI, LiteLLM, Cursor, and LangChain.
+**Languages:** Portuguese (native) · English (fluent) · Spanish (basic)
 
-**Technologies:** Python · Flask · Gunicorn · Antigravity CLI · Shell · Systemd · REST APIs · SSE Streaming
-
----
-
-### [Linux HomeLab Dashboard](https://github.com/marceloasl99/linux-homelab-dashboard)
-
-A responsive monitoring and service-management dashboard for Ubuntu, LXD, Docker, and Portainer.
-
-Key capabilities:
-
-- host CPU, memory, swap, storage, and network monitoring;
-- LXD instance inventory and resource visibility;
-- Docker container and health-status monitoring;
-- process and `systemd` service visibility;
-- editable service catalog;
-- weather and exchange-rate information;
-- responsive mobile interface and multiple themes.
-
-**Technologies:** Python · Flask · Linux · LXD · Docker · JavaScript · CSS
-
----
-
-## Browser-Based and Offline Tools
-
-### [Universal Toolkit](https://github.com/marceloasl99/universal-toolkit)
-
-A responsive, offline-ready browser toolkit with utilities for developers, engineers, scientists, analysts, and IT/OT professionals.
-
-The toolkit covers:
-
-- text conversions and encodings;
-- JSON and formatting utilities;
-- hashes and developer tools;
-- mathematics and finance;
-- engineering and unit conversion;
-- chemistry and science;
-- cybersecurity helpers;
-- networking, IoT, and industrial calculations;
-- blockchain-related conversions.
-
-**Technologies:** HTML · CSS · JavaScript · PWA · Offline-First Web
-
----
-
-### [Universal Text Converter](https://github.com/marceloasl99/universal-text-converter)
-
-A dependency-free browser application for text conversions, encoding and decoding, hash generation, formatting, and offline developer workflows.
-
-**Technologies:** HTML · CSS · JavaScript · PWA
-
----
-
-### [Finance OS — Personal Finance Dashboard](https://github.com/marceloasl99/dashboard-financeiro)
-
-A responsive personal-finance and investment dashboard connected to Google Sheets and designed to run without Node.js, npm, a backend, or a build process.
-
-Key capabilities:
-
-- yearly and monthly cash-flow analysis;
-- income, expenses, savings rate, and category distribution;
-- searchable transactions;
-- budgets and financial goals;
-- investment positions, allocation, performance, and maturity monitoring;
-- static deployment with a published Google Sheets workbook.
-
-**Technologies:** HTML · CSS · JavaScript · Google Sheets · Data Visualization
-
----
-
-### [Team and Location Draw](https://github.com/marceloasl99/sorteio)
-
-A lightweight, mobile-friendly browser application for randomly distributing selected participants among selected locations.
-
-Key capabilities:
-
-- simple participant and location selection;
-- balanced random distribution;
-- location-specific pages;
-- local weather information;
-- copy-ready results formatted for WhatsApp;
-- static deployment without a database or build process.
-
-**Technologies:** HTML · CSS · JavaScript · Weather API
-
----
-
-## Study and Laboratory Environments
-
-### [Rapid SCADA Study Environment](https://github.com/marceloasl99/scada-v6)
-
-A fork used for study, testing, and laboratory work involving SCADA, industrial automation, industrial protocols, and systems integration.
-
-**Technologies:** SCADA · C# · Industrial Automation · Modbus · OPC
-
----
-
-## Education
-
-- **MBA in Industrial Automation** — University of São Paulo, PECE;
-- **Specialization in Occupational Safety Engineering** — University of São Paulo, PECE;
-- **Production Engineering** — Anhembi Morumbi University.
-
----
-
-## Professional Development
-
-- Google Cybersecurity Professional Certificate;
-- Microsoft Azure Fundamentals — AZ-900;
-- CCNAv7: Introduction to Networks;
-- Python — basic and advanced;
-- Big Data Fundamentals;
-- JavaScript fundamentals;
-- LGPD, privacy, and data protection.
-
----
-
-## Current Interests
-
-- secure IT/OT architecture;
-- industrial cybersecurity;
-- Cisco and industrial network diagnostics;
-- SCADA and PLC integration;
-- industrial protocols and data acquisition;
-- local and offline AI for technical operations;
-- monitoring for edge and self-hosted systems;
-- infrastructure automation;
-- repeatable troubleshooting workflows;
-- lightweight technical tools for restricted environments.
-
----
-
-## Languages
-
-- Portuguese — native;
-- English — fluent;
-- Spanish — basic.
-
----
-
-## Engineering Principles
+## Engineering principles
 
 ```text
 Safety before convenience.
 Visibility before assumptions.
 Simple solutions before unnecessary complexity.
 Documentation as part of the solution.
-Automation with clear operational control.
-Cybersecurity integrated into IT/OT design.
 ```
+
+<details>
+<summary><b>🇧🇷 Resumo em português</b></summary>
+
+<br/>
+
+Engenheiro de Produção com mais de 15 anos em automação industrial, infraestrutura OT e redes industriais, com pós-graduação em Automação Industrial e em Engenharia de Segurança do Trabalho pela USP.
+
+Publico aqui ferramentas pequenas e práticas: coletores somente leitura para redes Cisco e OT, simuladores de protocolo industrial, painéis para HomeLab e, mais recentemente, projetos com LLMs locais, RAG e n8n. A maioria funciona offline e tem documentação em português ou inglês.
+
+</details>
 
 ---
 
 <div align="center">
 
-## Contact
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marcelo-as-lopes)
 
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-as-lopes)
-
-Explore the repositories to find practical projects involving **IT/OT, industrial networks, Modbus TCP, Cisco IOS-XE, SCADA, Linux, Windows, cybersecurity, monitoring, and automation**.
+<sub>Last updated: January 2027</sub>
 
 </div>
