@@ -167,11 +167,11 @@ A terminal launcher for running GGUF models locally with llama.cpp on Windows, L
 | Area | Tools |
 |---|---|
 | Languages | PowerShell · Python · JavaScript · PHP · Bash · SQL |
-| Automation | PLCs (WEG, Phoenix Contact, Delta, Schneider Electric) · Ladder · Elipse SCADA · Rapid SCADA |
-| Industrial protocols | Modbus RTU/TCP · CAN · MQTT · OPC UA |
+| Automation | PLCs (Siemens, Rockwell, WEG, Phoenix Contact, Delta, Schneider Electric) · Elipse SCADA · Rapid SCADA |
+| Industrial protocols | Modbus RTU/TCP · PROFINET · PROFIBUS · CAN · MQTT · OPC UA |
 | Networks | Cisco IOS and IOS-XE · VLAN · STP · EtherChannel · ACL · firewalls · VPN |
-| Infrastructure | Linux · Windows Server · LXD · Docker · Portainer · nginx |
-| AI | llama.cpp · RAG · n8n · OpenAI-compatible APIs |
+| Infrastructure | Linux · Windows Server · Proxmox · LXD · Docker · Portainer · nginx |
+| AI | llama.cpp · RAG · n8n · OpenAI-compatible APIs · Gemini · Whisper · FlashRank · RapidOCR |
 
 </details>
 
