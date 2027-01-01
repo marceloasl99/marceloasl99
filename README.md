@@ -1,7 +1,5 @@
 <div align="center">
 
-# Hi, I'm Marcelo Lopes 👋
-
 ### IT/OT · Industrial Networks · Automation · Cybersecurity · Local AI
 
 Production Engineer with more than 15 years in industrial automation, OT infrastructure and industrial networks.<br/>
